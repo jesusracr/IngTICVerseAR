@@ -159,7 +159,7 @@
       <div class="eyebrow">TESJI · Tecnología que inspira</div>
       <h1>Ingeniería en <span>TIC</span></h1>
       <img class="art" src="./DifusionTicsRA.png" alt="Tarjeta de difusión de Ingeniería en TIC del TESJI">
-      <p>¡Bienvenido a Ingeniería en TIC! Conoce las áreas de la carrera con nuestro lince virtual, rodeado de un holograma tecnológico interactivo.</p>
+      <p>¡Bienvenido a Ingeniería en TIC! Conoce las áreas de la carrera con nuestro lince ilustrado en el centro, rodeado de un holograma tecnológico interactivo.</p>
       <div class="actions">
         <button id="showAR" class="btn primary" type="button">▣ Vivir experiencia de realidad aumentada</button>
         <a id="reticulaLink" class="btn btn-link secondary" href="./Ret%C3%ADcula%20TICS.pdf" target="_blank" rel="noopener noreferrer">▤ Ver retícula de Ingeniería en TIC</a>
@@ -178,11 +178,11 @@
     <div class="label-camara" id="cameraHint" hidden>Apunta la cámara hacia la tarjeta de Ingeniería en TIC.</div>
     <div class="hud-bottom">
       <div class="lince-tools" role="group" aria-label="Controles de la mascota">
-        <button class="lince-tool" id="rotateLince" type="button" aria-label="Girar lince">↶ Inclinar lince</button>
+        <button class="lince-tool" id="rotateLince" type="button" aria-label="Inclinar imagen del lince">↶ Inclinar lince</button>
         <button class="lince-tool" id="smallerLince" type="button" aria-label="Reducir lince">− Tamaño</button>
         <button class="lince-tool" id="biggerLince" type="button" aria-label="Aumentar lince">+ Tamaño</button>
       </div>
-      <p class="model-status" id="modelToggleHint">Lince virtual listo para aparecer sobre tu tarjeta.</p>
+      <p class="model-status" id="modelToggleHint">Lince ilustrado listo para aparecer sobre tu tarjeta.</p>
       <p>Toca un globo o un botón para explorar la carrera</p><div class="chips">
       <button class="chip" data-topic="programacion">&lt;/&gt; Programación</button>
       <button class="chip" data-topic="redes">◎ Redes</button>
@@ -296,7 +296,7 @@ async function run(){
   document.getElementById('biggerLince').onclick = () => { tamaño = Math.min(1.5, tamaño+.12); actualizarTransform(); };
 
   // El lince es un recorte 2D con transparencia que flota delante de la esfera.
-  modelStatus.textContent = 'Lince ilustrado listo · toca los temas que flotan alrededor.';
+  modelStatus.textContent = 'Lince ilustrado en el centro · selecciona los temas de alrededor.';
 
   // Permitir tocar las etiquetas holográficas en pantalla usando raycasting de Three.js.
   // En móvil los botones inferiores siguen disponibles si cuesta acertar una burbuja.
